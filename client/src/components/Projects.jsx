@@ -10,7 +10,7 @@ const projects = [
   tagline: 'Encrypted Temporary Chat Platform',
   description:
     'A secure real-time chat platform built for private and temporary conversations. Users can instantly create or join encrypted chat rooms without any signup or login. Each room automatically self-destructs after 10 minutes, ensuring privacy, anonymity, and a distraction-free communication experience.',
-  tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Socket.io', 'Tailwind CSS'],
+  tech: ['React.js', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Upstash Redis', 'Vercel'],
   emoji: '💬',
   accent: '#c8f04e',
   github: 'https://github.com/Anujpal-dev',
@@ -22,8 +22,8 @@ const projects = [
   name: 'Portfolio',
   tagline: 'Developer Portfolio Website',
   description:
-    'Ephevia is a real-time self-destructing chat platform where users can create temporary private rooms and communicate anonymously without accounts. Rooms automatically expire after 10 minutes, ensuring privacy and minimal digital footprint. Built with a modern responsive UI, live messaging, image sharing, read receipts, and room destruction features.',
-  tech: ['React.js', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Upstash Redis', 'Vercel'],
+    'A modern full-stack developer portfolio designed to showcase projects, skills, and professional experience with smooth animations and an immersive user interface. Built with React and Vite for high performance, integrated with a custom Node.js and Express REST API, and connected to MongoDB for storing contact form submissions efficiently.',
+  tech: ['React.js', 'Node.js', 'MongoDB', 'Express.js'],
   emoji: '🌐',
   accent: '#7c5cfc',
   github: 'https://github.com/Anujpal-dev',
