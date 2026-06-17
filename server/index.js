@@ -16,9 +16,10 @@ app.use(morgan('dev'));
 
 // CORS
 app.use(cors({
-  origin: process.env.NODE_ENV === 'production'
-    ? 'https://your-domain.com'
-    : 'http://localhost:5173',
+  origin: [
+    'http://localhost:5173',
+    'https://portfolio-website-taupe-sigma.vercel.app'
+  ],
   credentials: true,
 }));
 

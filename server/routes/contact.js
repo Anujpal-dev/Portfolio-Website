@@ -6,7 +6,7 @@ const router = express.Router();
 
 const contactValidation = [
   body('name').trim().notEmpty().withMessage('Name is required').isLength({ min: 2, max: 100 }),
-  body('email').trim().isEmail().withMessage('Valid email is required').normalizeEmail(),
+  body('email').trim().isEmail().withMessage('Valid email is required'),
   body('subject').optional().trim().isLength({ max: 200 }),
   body('message').trim().notEmpty().withMessage('Message is required').isLength({ min: 10, max: 2000 }),
 ];
